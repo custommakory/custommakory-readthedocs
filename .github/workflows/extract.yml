@@ -1,0 +1,22 @@
+name: Extract site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip site to repo root
+        run: |
+          unzip -o readthedocs-site.zip
+          rm readthedocs-site.zip
+          if [ ! -f mkdocs.yml ]; then d=$(find . -maxdepth 2 -name mkdocs.yml -not -path './.github/*' | head -1 | xargs -r dirname); if [ -n "$d" ] && [ "$d" != "." ]; then cp -a "$d"/. . && rm -rf "$d"; fi; fi
+          rm -f .github/workflows/extract.yml
+          ls -la
+          ls docs | wc -l
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract Custom Makory documentation site"
+          git push
