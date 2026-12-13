@@ -1,0 +1,77 @@
+site_name: Custom Makory
+site_url: https://custommakory.readthedocs.io/
+site_description: Documentation and guides for signage, corporate gifts and awards made in Bangladesh by Custom Makory since 2014.
+site_author: Custom Makory
+repo_url: https://github.com/custommakory/custommakory-readthedocs
+copyright: Copyright 2026 Custom Makory, Shop 143/B, DU Market, Dhaka 1000
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - About Us: about-us.md
+  - Signage Solutions:
+      - Overview: signage-solutions.md
+      - Sign Board Design: sign-board-design.md
+      - LED Signage: led-signage.md
+      - Neon Signage: neon-signage.md
+      - Digital Signage: digital-signage.md
+      - Billboards: billboards.md
+      - Banners: banners.md
+      - Stickers Printing: stickers-printing.md
+      - Name Plates: name-plates.md
+  - Promotional & Corporate Gifts:
+      - Overview: promotional-corporate-gifts.md
+      - Badge: badge.md
+      - Key Ring: key-ring.md
+      - Corporate Gifts: corporate-gifts.md
+      - Coat Pin: coat-pin.md
+  - Awards & Recognition:
+      - Overview: awards-recognition.md
+      - Plaque: plaque.md
+      - Crest: crest.md
+      - Trophy: trophy.md
+      - Medal: medal.md
+  - Factory and Production: factory-and-production.md
+  - Contact: contact.md
+  - Business Policies:
+      - Overview: business-policies.md
+      - Privacy Policy: privacy-policy.md
+      - Terms and Conditions: terms-and-conditions.md
+      - Shipping Policy: shipping-policy.md
+      - Refund Policy: refund-policy.md
+      - Payment: payment.md
